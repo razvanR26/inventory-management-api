@@ -1,0 +1,2 @@
+ALTER TABLE idempotency_records
+ALTER COLUMN expires_at SET DEFAULT CURRENT_TIMESTAMP + INTERVAL '24 hours';
